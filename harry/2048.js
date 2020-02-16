@@ -1,3 +1,5 @@
+size(400,400);
+
 //TODO: 
 //Sound
 //Scene
@@ -435,7 +437,7 @@ draw = function() {
         gameoverScreen.draw();
     } 
     if (goalReachDisplay>0) {
-        playSound(getSound("retro/whistle1"));
+        //playSound(getSound("retro/whistle1"));
         fill(255, 0, 0);
         textSize(20);
         text(msg, 10,200,380, 200);
@@ -497,6 +499,10 @@ mouseReleased = function() {
     }  
     
 };
+
+
+  
+
 
 
   
